@@ -1,3 +1,11 @@
+<!-- lcf-harness-kit:start -->
+## Harness Kit for AI Coding Agents
+
+Drop-in agent templates, guardrail hooks, CI checks, checklists and a 12-page Quickstart. **Personal US$24 / Team US$59**. One-time PayPal checkout; download through the return page. Refund within 14 days if delivery fails.
+
+**[Explore the kit and buy via PayPal →](https://shop.leandrocaladoferreira.com/harness-kit/?utm_source=github&utm_medium=profile&utm_campaign=harness_kit)**
+<!-- lcf-harness-kit:end -->
+
 ## 📚 Featured Amazon Book — Harness Engineering for AI Coding Agents
 
 **Claude Code, Codex and Cursor can produce code fast. The hard part is making their changes safe to ship.** This practical guide covers agent boundaries, AGENTS.md rules, task contracts, automated tests, security checks and CI gates.
