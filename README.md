@@ -20,6 +20,12 @@ Drop-in agent templates, guardrail hooks, CI checks, checklists and a 12-page Qu
 
 **[Browse selected Amazon books →](https://www.lcfconsulting.com.br/livros/)**
 
+### Free Databricks Delta lab: same total, wrong `STRUCT` fields
+
+If the source fields are ordered `b, a, c`, a positional insert can swap `a` and `b` while the aggregate stays identical. LCF Consulting’s free lab contrasts that case with name-based matching and explains what to verify before Databricks’ announced change starting December 10. It is a simulation, not a live workspace test.
+
+[Open the interactive lab and download the CSV](https://www.lcfconsulting.com.br/dossies/databricks-delta-10-dezembro-struct-nome-posicao/?utm_source=github_profile&utm_medium=referral&utm_campaign=delta_struct_dezembro_2026&utm_content=laboratorio)
+
 ---
 
 <!-- readymadedesk-csvshield-launch:start -->
