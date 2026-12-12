@@ -12,6 +12,20 @@ Drop-in agent templates, guardrail hooks, CI checks, checklists and a 12-page Qu
 
 **[Read or buy on Amazon.com →](https://www.amazon.com/dp/B0GYG3WG4Q)** · **[Amazon Brasil →](https://www.amazon.com.br/dp/B0GYG3WG4Q)** · [What is inside the book](https://leandrocaladoferreira.com/books/harness-engineering-ai-coding-agents)
 
+### Free coding-agent release checklist
+
+Before merging an AI-generated patch, require five independent checks:
+
+1. **Scope:** compare changed paths against the task's allowed files; reject unexpected changes.
+2. **Evidence:** run targeted tests and the relevant regression suite outside the agent's own claims.
+3. **Permissions:** deny production credentials and unrestricted network access by default.
+4. **Review:** inspect dependency changes, migrations and authentication logic separately.
+5. **Recovery:** keep a known-good revision and document how to revert or compensate for side effects.
+
+A passing test suite is necessary, not sufficient: a patch can pass tests while exceeding its authorized scope. Enforce both conditions in CI.
+
+Further reading from the author: [Harness Engineering for AI Coding Agents — Amazon US](https://www.amazon.com/dp/B0GYG3WG4Q).
+
 ### New: Harness Engineering for Data Agents on Databricks
 
 **Building Databricks data agents for production?** Explore tool permissions, Unity Catalog governance, MCP gateways, Lakeflow, data contracts, quality gates and failure recovery in the companion book.
