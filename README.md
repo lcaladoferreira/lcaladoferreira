@@ -34,6 +34,24 @@ Further reading from the author: [Harness Engineering for AI Coding Agents — A
 
 **[Browse selected Amazon books →](https://www.lcfconsulting.com.br/livros/)**
 
+
+### Free cost comparison: a cheaper AI task is not a cheaper accepted result
+
+The GPT-6.3 Astra announcement compares **cost per task in a specific benchmark**. That is a different denominator from an API unit price or the cost of an accepted production output.
+
+Here is a deliberately fictional example, not a test of either model:
+
+| Same batch: 20 tasks | Total spend, same currency | Accepted outputs | Spend per accepted output |
+|---|---:|---:|---:|
+| A | 10 | 10 | 1.00 |
+| B | 8 | 6 | 1.33 |
+
+B spends less on the batch but more per accepted output. Use the same acceptance checks, count retries, and record human review separately or disclose when it is included. With no accepted outputs, the ratio is undefined, **not zero**.
+
+[Use LCF’s free local calculator, download the CSV and check the primary sources →](https://www.lcfconsulting.com.br/dossies/gpt-6-3-astra-custo-tarefa-preco-api/?utm_source=github_profile&utm_medium=referral&utm_campaign=gpt63_custo_2026&utm_content=accepted_output)
+
+No model API call or account is needed for this calculator. The example does not predict customer savings. Editorial analysis by LCF Consulting, December 13, 2026.
+
 ### Free Databricks Delta lab: same total, wrong `STRUCT` fields
 
 If the source fields are ordered `b, a, c`, a positional insert can swap `a` and `b` while the aggregate stays identical. LCF Consulting’s free lab contrasts that case with name-based matching and explains what to verify before Databricks’ announced change starting December 10. It is a simulation, not a live workspace test.
